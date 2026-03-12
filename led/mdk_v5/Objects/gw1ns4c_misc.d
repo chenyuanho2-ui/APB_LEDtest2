@@ -1,0 +1,17 @@
+.\objects\gw1ns4c_misc.o: ..\driver\gw1ns4c_misc.c
+.\objects\gw1ns4c_misc.o: ..\driver\gw1ns4c_misc.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c.h
+.\objects\gw1ns4c_misc.o: ..\cmsis\core_cm3.h
+.\objects\gw1ns4c_misc.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\gw1ns4c_misc.o: ..\cmsis\system_gw1ns4c.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c_conf.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c_gpio.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c_wdog.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c_uart.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c_timer.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c_spi.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c_i2c.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c_misc.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c_syscon.h
+.\objects\gw1ns4c_misc.o: ..\inc\gw1ns4c_rtc.h

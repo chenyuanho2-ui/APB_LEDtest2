@@ -1,0 +1,17 @@
+.\objects\delay.o: ..\middleware\delay.c
+.\objects\delay.o: ..\middleware\delay.h
+.\objects\delay.o: ..\inc\gw1ns4c.h
+.\objects\delay.o: ..\cmsis\core_cm3.h
+.\objects\delay.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\delay.o: ..\cmsis\system_gw1ns4c.h
+.\objects\delay.o: ..\inc\gw1ns4c_conf.h
+.\objects\delay.o: ..\inc\gw1ns4c_gpio.h
+.\objects\delay.o: ..\inc\gw1ns4c.h
+.\objects\delay.o: ..\inc\gw1ns4c_wdog.h
+.\objects\delay.o: ..\inc\gw1ns4c_uart.h
+.\objects\delay.o: ..\inc\gw1ns4c_timer.h
+.\objects\delay.o: ..\inc\gw1ns4c_spi.h
+.\objects\delay.o: ..\inc\gw1ns4c_i2c.h
+.\objects\delay.o: ..\inc\gw1ns4c_misc.h
+.\objects\delay.o: ..\inc\gw1ns4c_syscon.h
+.\objects\delay.o: ..\inc\gw1ns4c_rtc.h

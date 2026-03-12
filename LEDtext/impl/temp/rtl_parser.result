@@ -1,0 +1,20 @@
+[
+ {
+  "InstFile" : "D:/AWORK/04_Archives/SOFT/fpga/tangnano4k/APB_LEDtest2/LEDtext/src/top.v",
+  "InstLine" : 1,
+  "InstName" : "top",
+  "ModuleFile" : "D:/AWORK/04_Archives/SOFT/fpga/tangnano4k/APB_LEDtest2/LEDtext/src/top.v",
+  "ModuleLine" : 1,
+  "ModuleName" : "top",
+  "SubInsts" : [
+   {
+    "InstFile" : "D:/AWORK/04_Archives/SOFT/fpga/tangnano4k/APB_LEDtest2/LEDtext/src/top.v",
+    "InstLine" : 9,
+    "InstName" : "empu_inst",
+    "ModuleFile" : "D:/AWORK/04_Archives/SOFT/fpga/tangnano4k/APB_LEDtest2/LEDtext/src/gowin_empu/gowin_empu.v",
+    "ModuleLine" : 9,
+    "ModuleName" : "Gowin_EMPU_Top"
+   }
+  ]
+ }
+]

@@ -1,0 +1,116 @@
+Dependencies for Project 'led', Target 'led': (DO NOT MODIFY !)
+F (..\src\gw1ns4c_it.c)(0x688C2053)(--c99 -c --cpu Cortex-M3 --li -g -O0 --apcs=interwork --split_sections -I ..\inc -I ..\driver -I ..\cmsis -I ..\middleware-I.\RTE\_led-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3-o .\objects\gw1ns4c_it.o --omf_browse .\objects\gw1ns4c_it.crf --depend .\objects\gw1ns4c_it.d)
+I (..\inc\gw1ns4c_it.h)(0x688C205E)
+I (..\inc\gw1ns4c.h)(0x688B404E)
+I (..\cmsis\core_cm3.h)(0x5FFD65FD)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\cmsis\system_gw1ns4c.h)(0x659F4E00)
+I (..\inc\gw1ns4c_conf.h)(0x659E4E43)
+I (..\inc\gw1ns4c_gpio.h)(0x67FC6715)
+I (..\inc\gw1ns4c_wdog.h)(0x6374AAA8)
+I (..\inc\gw1ns4c_uart.h)(0x6374AA92)
+I (..\inc\gw1ns4c_timer.h)(0x6374AA7F)
+I (..\inc\gw1ns4c_spi.h)(0x6374A3F4)
+I (..\inc\gw1ns4c_i2c.h)(0x6374A3AF)
+I (..\inc\gw1ns4c_misc.h)(0x659E52B4)
+I (..\inc\gw1ns4c_syscon.h)(0x6374AA68)
+I (..\inc\gw1ns4c_rtc.h)(0x6374A3DD)
+F (..\src\main.c)(0x659F56FC)(--c99 -c --cpu Cortex-M3 --li -g -O0 --apcs=interwork --split_sections -I ..\inc -I ..\driver -I ..\cmsis -I ..\middleware-I.\RTE\_led-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3-o .\objects\main.o --omf_browse .\objects\main.crf --depend .\objects\main.d)
+I (..\middleware\gpio.h)(0x659E56B5)
+I (..\inc\gw1ns4c.h)(0x688B404E)
+I (..\cmsis\core_cm3.h)(0x5FFD65FD)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\cmsis\system_gw1ns4c.h)(0x659F4E00)
+I (..\inc\gw1ns4c_conf.h)(0x659E4E43)
+I (..\inc\gw1ns4c_gpio.h)(0x67FC6715)
+I (..\inc\gw1ns4c_wdog.h)(0x6374AAA8)
+I (..\inc\gw1ns4c_uart.h)(0x6374AA92)
+I (..\inc\gw1ns4c_timer.h)(0x6374AA7F)
+I (..\inc\gw1ns4c_spi.h)(0x6374A3F4)
+I (..\inc\gw1ns4c_i2c.h)(0x6374A3AF)
+I (..\inc\gw1ns4c_misc.h)(0x659E52B4)
+I (..\inc\gw1ns4c_syscon.h)(0x6374AA68)
+I (..\inc\gw1ns4c_rtc.h)(0x6374A3DD)
+I (..\middleware\delay.h)(0x659E56A1)
+F (..\driver\gw1ns4c_gpio.c)(0x67FC6703)(--c99 -c --cpu Cortex-M3 --li -g -O0 --apcs=interwork --split_sections -I ..\inc -I ..\driver -I ..\cmsis -I ..\middleware-I.\RTE\_led-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3-o .\objects\gw1ns4c_gpio.o --omf_browse .\objects\gw1ns4c_gpio.crf --depend .\objects\gw1ns4c_gpio.d)
+I (..\driver\gw1ns4c_gpio.h)(0x67FC6715)
+I (..\inc\gw1ns4c.h)(0x688B404E)
+I (..\cmsis\core_cm3.h)(0x5FFD65FD)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\cmsis\system_gw1ns4c.h)(0x659F4E00)
+I (..\inc\gw1ns4c_conf.h)(0x659E4E43)
+I (..\inc\gw1ns4c_gpio.h)(0x67FC6715)
+I (..\inc\gw1ns4c_wdog.h)(0x6374AAA8)
+I (..\inc\gw1ns4c_uart.h)(0x6374AA92)
+I (..\inc\gw1ns4c_timer.h)(0x6374AA7F)
+I (..\inc\gw1ns4c_spi.h)(0x6374A3F4)
+I (..\inc\gw1ns4c_i2c.h)(0x6374A3AF)
+I (..\inc\gw1ns4c_misc.h)(0x659E52B4)
+I (..\inc\gw1ns4c_syscon.h)(0x6374AA68)
+I (..\inc\gw1ns4c_rtc.h)(0x6374A3DD)
+F (..\driver\gw1ns4c_misc.c)(0x659E5275)(--c99 -c --cpu Cortex-M3 --li -g -O0 --apcs=interwork --split_sections -I ..\inc -I ..\driver -I ..\cmsis -I ..\middleware-I.\RTE\_led-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3-o .\objects\gw1ns4c_misc.o --omf_browse .\objects\gw1ns4c_misc.crf --depend .\objects\gw1ns4c_misc.d)
+I (..\driver\gw1ns4c_misc.h)(0x659E52B4)
+I (..\inc\gw1ns4c.h)(0x688B404E)
+I (..\cmsis\core_cm3.h)(0x5FFD65FD)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\cmsis\system_gw1ns4c.h)(0x659F4E00)
+I (..\inc\gw1ns4c_conf.h)(0x659E4E43)
+I (..\inc\gw1ns4c_gpio.h)(0x67FC6715)
+I (..\inc\gw1ns4c_wdog.h)(0x6374AAA8)
+I (..\inc\gw1ns4c_uart.h)(0x6374AA92)
+I (..\inc\gw1ns4c_timer.h)(0x6374AA7F)
+I (..\inc\gw1ns4c_spi.h)(0x6374A3F4)
+I (..\inc\gw1ns4c_i2c.h)(0x6374A3AF)
+I (..\inc\gw1ns4c_misc.h)(0x659E52B4)
+I (..\inc\gw1ns4c_syscon.h)(0x6374AA68)
+I (..\inc\gw1ns4c_rtc.h)(0x6374A3DD)
+F (..\cmsis\core_cm3.c)(0x5FFD65FD)(--c99 -c --cpu Cortex-M3 --li -g -O0 --apcs=interwork --split_sections -I ..\inc -I ..\driver -I ..\cmsis -I ..\middleware-I.\RTE\_led-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3-o .\objects\core_cm3.o --omf_browse .\objects\core_cm3.crf --depend .\objects\core_cm3.d)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+F (..\cmsis\system_gw1ns4c.c)(0x688C72D3)(--c99 -c --cpu Cortex-M3 --li -g -O0 --apcs=interwork --split_sections -I ..\inc -I ..\driver -I ..\cmsis -I ..\middleware-I.\RTE\_led-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3-o .\objects\system_gw1ns4c.o --omf_browse .\objects\system_gw1ns4c.crf --depend .\objects\system_gw1ns4c.d)
+I (..\inc\gw1ns4c.h)(0x688B404E)
+I (..\cmsis\core_cm3.h)(0x5FFD65FD)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\cmsis\system_gw1ns4c.h)(0x659F4E00)
+I (..\inc\gw1ns4c_conf.h)(0x659E4E43)
+I (..\inc\gw1ns4c_gpio.h)(0x67FC6715)
+I (..\inc\gw1ns4c_wdog.h)(0x6374AAA8)
+I (..\inc\gw1ns4c_uart.h)(0x6374AA92)
+I (..\inc\gw1ns4c_timer.h)(0x6374AA7F)
+I (..\inc\gw1ns4c_spi.h)(0x6374A3F4)
+I (..\inc\gw1ns4c_i2c.h)(0x6374A3AF)
+I (..\inc\gw1ns4c_misc.h)(0x659E52B4)
+I (..\inc\gw1ns4c_syscon.h)(0x6374AA68)
+I (..\inc\gw1ns4c_rtc.h)(0x6374A3DD)
+F (..\cmsis\startup_gw1ns4c.s)(0x688B449D)(--cpu Cortex-M3 --li -g --apcs=interwork -I.\RTE\_led-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 524" --pd "ARMCM3 SETA 1"--list .\listings\startup_gw1ns4c.lst --xref -o .\objects\startup_gw1ns4c.o --depend .\objects\startup_gw1ns4c.d)
+F (..\middleware\delay.c)(0x659F55BC)(--c99 -c --cpu Cortex-M3 --li -g -O0 --apcs=interwork --split_sections -I ..\inc -I ..\driver -I ..\cmsis -I ..\middleware-I.\RTE\_led-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3-o .\objects\delay.o --omf_browse .\objects\delay.crf --depend .\objects\delay.d)
+I (..\middleware\delay.h)(0x659E56A1)
+I (..\inc\gw1ns4c.h)(0x688B404E)
+I (..\cmsis\core_cm3.h)(0x5FFD65FD)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\cmsis\system_gw1ns4c.h)(0x659F4E00)
+I (..\inc\gw1ns4c_conf.h)(0x659E4E43)
+I (..\inc\gw1ns4c_gpio.h)(0x67FC6715)
+I (..\inc\gw1ns4c_wdog.h)(0x6374AAA8)
+I (..\inc\gw1ns4c_uart.h)(0x6374AA92)
+I (..\inc\gw1ns4c_timer.h)(0x6374AA7F)
+I (..\inc\gw1ns4c_spi.h)(0x6374A3F4)
+I (..\inc\gw1ns4c_i2c.h)(0x6374A3AF)
+I (..\inc\gw1ns4c_misc.h)(0x659E52B4)
+I (..\inc\gw1ns4c_syscon.h)(0x6374AA68)
+I (..\inc\gw1ns4c_rtc.h)(0x6374A3DD)
+F (..\middleware\gpio.c)(0x67FC8007)(--c99 -c --cpu Cortex-M3 --li -g -O0 --apcs=interwork --split_sections -I ..\inc -I ..\driver -I ..\cmsis -I ..\middleware-I.\RTE\_led-ID:\keil5\ARM\PACK\ARM\CMSIS\5.0.1\Device\ARM\ARMCM3\Include-ID:\keil5\ARM\CMSIS\Include-D__UVISION_VERSION="524" -DARMCM3-o .\objects\gpio.o --omf_browse .\objects\gpio.crf --depend .\objects\gpio.d)
+I (..\middleware\gpio.h)(0x659E56B5)
+I (..\inc\gw1ns4c.h)(0x688B404E)
+I (..\cmsis\core_cm3.h)(0x5FFD65FD)
+I (D:\keil5\ARM\ARMCC\include\stdint.h)(0x588B8344)
+I (..\cmsis\system_gw1ns4c.h)(0x659F4E00)
+I (..\inc\gw1ns4c_conf.h)(0x659E4E43)
+I (..\inc\gw1ns4c_gpio.h)(0x67FC6715)
+I (..\inc\gw1ns4c_wdog.h)(0x6374AAA8)
+I (..\inc\gw1ns4c_uart.h)(0x6374AA92)
+I (..\inc\gw1ns4c_timer.h)(0x6374AA7F)
+I (..\inc\gw1ns4c_spi.h)(0x6374A3F4)
+I (..\inc\gw1ns4c_i2c.h)(0x6374A3AF)
+I (..\inc\gw1ns4c_misc.h)(0x659E52B4)
+I (..\inc\gw1ns4c_syscon.h)(0x6374AA68)
+I (..\inc\gw1ns4c_rtc.h)(0x6374A3DD)

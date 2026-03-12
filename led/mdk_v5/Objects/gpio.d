@@ -1,0 +1,17 @@
+.\objects\gpio.o: ..\middleware\gpio.c
+.\objects\gpio.o: ..\middleware\gpio.h
+.\objects\gpio.o: ..\inc\gw1ns4c.h
+.\objects\gpio.o: ..\cmsis\core_cm3.h
+.\objects\gpio.o: D:\keil5\ARM\ARMCC\Bin\..\include\stdint.h
+.\objects\gpio.o: ..\cmsis\system_gw1ns4c.h
+.\objects\gpio.o: ..\inc\gw1ns4c_conf.h
+.\objects\gpio.o: ..\inc\gw1ns4c_gpio.h
+.\objects\gpio.o: ..\inc\gw1ns4c.h
+.\objects\gpio.o: ..\inc\gw1ns4c_wdog.h
+.\objects\gpio.o: ..\inc\gw1ns4c_uart.h
+.\objects\gpio.o: ..\inc\gw1ns4c_timer.h
+.\objects\gpio.o: ..\inc\gw1ns4c_spi.h
+.\objects\gpio.o: ..\inc\gw1ns4c_i2c.h
+.\objects\gpio.o: ..\inc\gw1ns4c_misc.h
+.\objects\gpio.o: ..\inc\gw1ns4c_syscon.h
+.\objects\gpio.o: ..\inc\gw1ns4c_rtc.h
